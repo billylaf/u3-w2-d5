@@ -2,11 +2,30 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/public/weather-svgrepo-com.svg"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>u3-w2-d5</title>
+    <title>Meteo App</title>
   </head>
-  <body>
+  <body
+    style="
+      min-height: 100vh;
+      /* https://grabient.com/AwGgdAjAbA7CFgExQiUYCsBmK8xYlTGAE45JgtwJgAWNcGU8KRCIA?angle=180 */
+
+      background: linear-gradient(
+        180deg,
+        #00084f 0%,
+        #001e78 25%,
+        #0034a6 50%,
+        #0049d8 75%,
+        #005eff 100%
+      );
+      color: white;
+    "
+  >
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
